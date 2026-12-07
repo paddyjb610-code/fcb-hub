@@ -1,15 +1,15 @@
 // FCB Hub app shell service worker.
 // Caches only the shell (page, icons, manifest). Hub data always comes live from Google.
 // Bump the version number whenever you change any of the shell files.
-var CACHE = "fcb-hub-shell-v1";
+var CACHE = "fcb-hub-shell-v2";
 var SHELL = [
   "./",
   "index.html",
   "manifest.json",
-  "icons/icon-192.png",
-  "icons/icon-512.png",
-  "icons/icon-maskable-512.png",
-  "icons/apple-touch-icon.png"
+  "icon-192.png",
+  "icon-512.png",
+  "icon-maskable-512.png",
+  "apple-touch-icon.png"
 ];
 
 self.addEventListener("install", function (e) {
